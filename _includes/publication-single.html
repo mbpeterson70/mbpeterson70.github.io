@@ -12,14 +12,24 @@
   {% assign title = post.title %}
 {% endif %}
 
- <table>
+{% assign pubid = post.slug | default: post.title | slugify %}
+
+ <table class="pub-card">
  <tr>
- <td style="width: 300px"><img src="/images/publications/{{ post.image }}" width=250px style="border: 2px solid black; float:left; margin-right:15px; border-radius: 20px;"/></td>
+ <td style="width: 300px">
+   {% if post.abstract %}
+   <a href="#" onclick="document.getElementById('dlg-{{ pubid }}').showModal();return false;" title="Show details" style="display:inline-block; cursor: zoom-in;">
+     <img src="/images/publications/{{ post.image }}" width=250px style="float:left; margin-right:15px; border-radius: 20px;"/>
+   </a>
+   {% else %}
+   <img src="/images/publications/{{ post.image }}" width=250px style="float:left; margin-right:15px; border-radius: 20px;"/>
+   {% endif %}
+ </td>
  <td>
  <div>
     <h2 style="margin-top: 10px; margin-bottom: 0px;">{{ title }}</h2>
 
-    {% assign authors = post.authors | replace_first: 'Mason Peterson', '<b style="color: #ffffff;">Mason Peterson</b>' %}
+    {% assign authors = post.authors | replace_first: 'Mason Peterson', '<b>Mason Peterson</b>' %}
     {% assign authors = authors | replace: '"{o}', 'ö' %}
     {% assign authors = authors | replace: '"{u}', 'ü' %}
     <h3 style="font-weight: normal; margin-top: 10px; margin-bottom: 0px;">{{ authors }}</h3>
@@ -92,3 +102,26 @@
  </td>
  </tr>
  </table>
+
+{% if post.abstract %}
+<dialog id="dlg-{{ pubid }}" class="pub-dialog">
+  <form method="dialog" class="pub-dialog-closeform">
+    <button class="pub-dialog-close" aria-label="Close">&times;</button>
+  </form>
+  <h2 class="pub-dialog-title">{{ title }}</h2>
+  <p class="pub-dialog-authors">{{ authors }}</p>
+  <p class="pub-dialog-venue">{{ post.venue }}, {{ post.year }}</p>
+  <p class="pub-dialog-abstract">{{ post.abstract }}</p>
+  <p class="pub-dialog-links">
+    {% if post.arxiv != "" and post.arxiv != "N/A" %}
+      <a href="{{ post.arxiv }}" target="_blank">Paper <i class="fa fa-file"></i></a>
+    {% endif %}
+    {% if post.links_to_code != "" and post.links_to_code != "N/A" %}
+      <a href="{{ post.links_to_code }}" target="_blank">Code <i class="fa fa-code"></i></a>
+    {% endif %}
+    {% if post.links_to_website != "" and post.links_to_website != "N/A" %}
+      <a href="{{ post.links_to_website }}" target="_blank">Website <i class="fa fa-globe-americas"></i></a>
+    {% endif %}
+  </p>
+</dialog>
+{% endif %}

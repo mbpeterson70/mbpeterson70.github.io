@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Publications: borderless card + figure popup dialog
+   ========================================================================== */
+
+/* override the theme's default table borders for publication cards */
+table.pub-card {
+  border: 0;
+
+  tr,
+  td,
+  th {
+    border: 0;
+    background-color: transparent;
+  }
+}
+
+.pub-dialog {
+  max-width: 640px;
+  width: calc(100% - 2em);
+  padding: 1.5em 1.75em 1.75em;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  color: $text-color;
+  background-color: #fff;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.55);
+  }
+
+  .pub-dialog-closeform {
+    margin: 0;
+    text-align: right;
+  }
+
+  .pub-dialog-close {
+    border: 0;
+    background: transparent;
+    font-size: 1.75em;
+    line-height: 1;
+    padding: 0;
+    cursor: pointer;
+    color: $gray;
+
+    &:hover {
+      color: $text-color;
+    }
+  }
+
+  .pub-dialog-title {
+    margin: 0 0 0.4em;
+    font-size: 1.3em;
+    line-height: 1.25;
+  }
+
+  .pub-dialog-authors {
+    margin: 0 0 0.25em;
+
+    /* the shared include bolds "Mason Peterson" in white for dark cards;
+       force it visible on the light dialog background */
+    b {
+      color: inherit !important;
+    }
+  }
+
+  .pub-dialog-venue {
+    margin: 0 0 1em;
+    font-style: italic;
+    color: $gray;
+  }
+
+  .pub-dialog-abstract {
+    margin: 0 0 1.25em;
+    line-height: 1.6;
+    text-align: justify;
+  }
+
+  .pub-dialog-links {
+    margin: 0;
+
+    a {
+      display: inline-block;
+      margin-right: 1em;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  }
+}
