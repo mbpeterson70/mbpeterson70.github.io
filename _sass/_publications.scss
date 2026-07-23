@@ -1,4 +1,71 @@
 /* ==========================================================================
+   Home page: publications figure collage
+   ========================================================================== */
+
+.pub-collage {
+  display: flex;
+  gap: 3px;
+  width: 100%;
+  margin: 1.75em 0;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  line-height: 0;
+  text-decoration: none !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+
+  img {
+    flex: 1 1 0;
+    width: 0;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: filter 0.3s ease, transform 0.3s ease;
+  }
+
+  .pub-collage-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.25em;
+    letter-spacing: 0.02em;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+    background: rgba(0, 0, 0, 0);
+    opacity: 0;
+    transition: opacity 0.3s ease, background 0.3s ease;
+    pointer-events: none;
+  }
+
+  &:hover {
+    img {
+      filter: brightness(0.45);
+    }
+
+    .pub-collage-overlay {
+      opacity: 1;
+      background: rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  @include breakpoint($small) {
+    img {
+      height: 110px;
+    }
+  }
+}
+
+/* ==========================================================================
    Publications: borderless card + figure popup dialog
    ========================================================================== */
 

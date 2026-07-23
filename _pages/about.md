@@ -12,6 +12,12 @@ I am a PhD student at MIT. I am passionate about multi-robot localization and pe
 I am a part of the Aerospace Controls Lab (ACL) at MIT and am advised by Professor Jonathan How. 
 Before starting my PhD, I received my SM degree also doing research in the ACL in 2024 and received my Bachelor's in Computer Engineering at Brigham Young University.
 
+<div markdown="0">
+<a class="pub-collage" href="/publications/" title="View all publications">
+{% for post in site.publications reversed %}{% if post.image %}<img src="/images/publications/{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy" />{% endif %}{% endfor %}<span class="pub-collage-overlay">View all publications &rarr;</span>
+</a>
+</div>
+
 -----
 
 

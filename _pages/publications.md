@@ -29,7 +29,7 @@ Pre-prints
   {% endif %}
 {% endfor %}
 
-Peer-Reviewed Publications
+Publications
 ======
 {% for post in site.publications reversed %}
   {% if post.status == "published" or post.status == "to appear" or post.status == "accepted" %}
