@@ -1,0 +1,26 @@
+- name: "ROMAN"
+  github: "mit-acl/roman"
+  description: "View-invariant global localization method that matches open-set objects across different robot viewpoints for reliable pose estimation, even when a scene is observed from opposite directions."
+  image: "roman.jpg"
+  website: "http://acl.mit.edu/roman/"
+
+- name: "Meridian"
+  github: "mit-acl/meridian"
+  description: "Localizes a ground robot from aerial ortho-imagery, providing meter-level pose estimates without any initial pose information or environmental fine-tuning."
+  image: "meridian.gif"
+
+- name: "robotdatapy"
+  github: "mbpeterson70/robotdatapy"
+  description: "Python package designed to make accessing and manipulating robot and geometric data easy."
+  image: "robotdatapy.png"
+
+- name: "TCAFF"
+  github: "mit-acl/tcaff"
+  description: "Multiple hypothesis algorithm for temporally consistent alignment of coordinate frames between collaborative robots."
+  image: "tcaff.png"
+
+- name: "Quadplane Project"
+  github: "mbpeterson70/quadplane_project"
+  description: "Trajectory tracking simulation and controller for eVTOL quadplane vehicles, including low-level control allocation and dynamics modeling."
+  image: "quadplane.jpg"
+  video: "https://youtu.be/Ril7SRwQxD4"

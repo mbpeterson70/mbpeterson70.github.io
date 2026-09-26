@@ -1,0 +1,34 @@
+<table class="pub-card">
+<tr>
+<td style="width: 300px">
+  <a href="https://github.com/{{ item.github }}" target="_blank" style="display:inline-block;">
+    <img src="/images/software/{{ item.image }}" width="250px" style="float:left; margin-right:15px; border-radius: 20px; object-fit: cover; height: 167px;"/>
+  </a>
+</td>
+<td>
+<div>
+  <h2 style="margin-top: 10px; margin-bottom: 0px;">
+    <a href="https://github.com/{{ item.github }}" target="_blank" style="text-decoration: none; color: inherit;">{{ item.name }}</a>
+  </h2>
+  <h3 style="font-weight: normal; margin-top: 8px; margin-bottom: 8px;">{{ item.description }}</h3>
+  <div style="margin-top: 10px; margin-bottom: 6px;">
+    <a href="https://github.com/{{ item.github }}/stargazers" target="_blank" style="text-decoration: none; margin-right: 8px;">
+      <img src="https://img.shields.io/github/stars/{{ item.github }}?style=social" alt="GitHub stars"/>
+    </a>
+    <a href="https://github.com/{{ item.github }}/forks" target="_blank" style="text-decoration: none;">
+      <img src="https://img.shields.io/github/forks/{{ item.github }}?style=social" alt="GitHub forks"/>
+    </a>
+  </div>
+  <h3 style="margin-top: 8px; margin-bottom: 0px;">
+    <a style="text-decoration: none;" href="https://github.com/{{ item.github }}" target="_blank">Code <i class="fa fa-code"></i></a>&nbsp;&nbsp;&nbsp;
+    {% if item.website %}
+      <a style="text-decoration: none;" href="{{ item.website }}" target="_blank">Website <i class="fa fa-globe-americas"></i></a>&nbsp;&nbsp;&nbsp;
+    {% endif %}
+    {% if item.video %}
+      <a style="text-decoration: none;" href="{{ item.video }}" target="_blank">Video <i class="fa fa-film"></i></a>&nbsp;&nbsp;&nbsp;
+    {% endif %}
+  </h3>
+</div>
+</td>
+</tr>
+</table>
