@@ -27,6 +27,7 @@ author:
   bio              : "MIT Robotics PhD Student"
   # location         : "Earth"
   employer         : "Aerospace Controls Lab"
+  employer_url     : "https://acl.mit.edu"
   uri              : # URL
   email            : "masonbp@mit.edu" 
 

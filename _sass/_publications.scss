@@ -72,6 +72,8 @@
 /* override the theme's default table borders for publication cards */
 table.pub-card {
   border: 0;
+  /* scale all entry text (titles, authors, venue, links, badges) */
+  font-size: 0.9em;
 
   tr,
   td,
