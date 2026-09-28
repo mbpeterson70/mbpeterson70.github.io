@@ -8,20 +8,20 @@ author_profile: true
 {% include base_path %}
 
 <style>
-  .gh-stats { text-align: left; margin: 0.5em 0 1.5em; }
+  .gh-stats { text-align: left; margin: 1.5em 0 0.5em; }
   .gh-stats .gh-overall { display: block; width: min(644px, 100%); }
   .gh-stats img { width: 100%; height: auto; display: block; }
 </style>
+
+{% for item in site.data.software %}
+  {% include software-single.html %}
+{% endfor %}
 
 <div class="gh-stats" markdown="0">
   <a class="gh-overall" href="https://github.com/mbpeterson70" target="_blank" rel="noopener">
     <img src="https://github-readme-stats-rrak.vercel.app/api?username=mbpeterson70&include_all_commits=true&show_icons=true&hide_border=true&hide_title=false&disable_animations=true" alt="Mason Peterson's GitHub stats" loading="lazy" />
   </a>
 </div>
-
-{% for item in site.data.software %}
-  {% include software-single.html %}
-{% endfor %}
 
 <script>
   (function () {
