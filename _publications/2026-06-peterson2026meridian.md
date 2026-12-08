@@ -1,10 +1,10 @@
 ---
 title: "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments"
 authors: "Mason Peterson, Qingyuan Li, Yixuan Jia, Fernando Cladera, Carlos Nieto-Granda, Camillo Jose Taylor, Jonathan P. How"
-venue: "arXiv preprint"
+venue: "IEEE Robotics and Automation Letters (RA-L)"
 year: "2026"
 status: "published"
-type: "preprint"
+type: "journal"
 awards: "N/A"
 image: "meridian_fig1.png"
 abstract: >
@@ -28,8 +28,8 @@ abstract: >
   campus area, and a wilderness camp, with an average optimized trajectory error of
   2.4 m over 19 km of ground traversal.
 arxiv: "https://arxiv.org/abs/2606.06312"
-official_link: ""
-doi: ""
+official_link: "https://ieeexplore.ieee.org/document/11802971"
+doi: "10.1109/LRA.2026.3754364"
 month: "6"
 address: ""
 school: ""
@@ -37,7 +37,7 @@ notes: ""
 include_on_website: true
 links_to_code: "https://github.com/mit-acl/meridian"
 links_to_video: ""
-links_to_website: ""
+links_to_website: "https://acl.mit.edu/meridian/"
 links_to_citation: ""
 collection: publications
 permalink: /publication/2026-meridian.html
@@ -47,8 +47,11 @@ permalink: /publication/2026-meridian.html
 @article{peterson2026meridian,
   Title = {Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments},
   Author = {Peterson, Mason B. and Li, Qingyuan and Jia, Yixuan and Cladera, Fernando and Nieto-Granda, Carlos and Taylor, Camillo Jose and How, Jonathan P.},
-  Journal = {arXiv preprint arXiv:2606.06312},
+  Journal = {IEEE Robotics and Automation Letters},
+  Volume = {12},
+  Number = {1},
+  Pages = {915--922},
   Year = {2026},
-  Url = {https://arxiv.org/abs/2606.06312},
+  Doi = {10.1109/LRA.2026.3754364},
 }
 ```

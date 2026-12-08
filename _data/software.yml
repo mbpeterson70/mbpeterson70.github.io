@@ -8,6 +8,7 @@
   github: "mit-acl/meridian"
   description: "Localizes a ground robot from aerial ortho-imagery, providing meter-level pose estimates without any initial pose information or environmental fine-tuning."
   image: "meridian.gif"
+  website: "https://acl.mit.edu/meridian/"
 
 - name: "robotdatapy"
   github: "mbpeterson70/robotdatapy"
