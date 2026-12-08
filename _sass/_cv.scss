@@ -1,0 +1,158 @@
+/* ==========================================================================
+   CV page
+   ========================================================================== */
+
+.cv {
+  font-size: 0.9em;
+
+  ul,
+  ol {
+    margin-top: 0.4em;
+  }
+
+  li {
+    margin-bottom: 0.25em;
+  }
+}
+
+.cv-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin-bottom: 1em;
+
+  @include breakpoint(max-width $medium) {
+    flex-direction: column-reverse;
+    gap: 0.75em;
+  }
+}
+
+.cv-summary {
+  flex: 1;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.cv-download {
+  flex-shrink: 0;
+  padding: 0.6em 1.1em;
+  border-radius: 8px;
+  background-color: $link-color;
+  color: #fff !important;
+  font-weight: bold;
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    background-color: $link-color-hover;
+    transform: translateY(-1px);
+  }
+}
+
+.cv-heading {
+  margin-top: 1.75em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid $border-color;
+}
+
+.cv-subheading {
+  margin: 1em 0 0.25em;
+  font-size: 1em;
+  color: $gray;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* entries hang off a vertical line with a dot per entry */
+.cv-timeline {
+  position: relative;
+  margin-left: 0.4em;
+  padding-left: 1.4em;
+  border-left: 2px solid $border-color;
+}
+
+.cv-entry {
+  position: relative;
+  margin-bottom: 1.25em;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.4em - 6px);
+    top: 0.45em;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: $link-color;
+    box-shadow: 0 0 0 3px $background-color;
+  }
+
+  ul {
+    margin-bottom: 0;
+  }
+}
+
+.cv-entry-head,
+.cv-entry-sub {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 1em;
+}
+
+.cv-entry-title {
+  font-weight: bold;
+}
+
+.cv-entry-sub {
+  font-style: italic;
+}
+
+.cv-entry-date,
+.cv-entry-loc {
+  color: $gray;
+  white-space: nowrap;
+}
+
+.cv-award {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.cv-pubs li {
+  margin-bottom: 0.6em;
+  line-height: 1.5;
+}
+
+.cv-skill-row {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 0.6em;
+
+  @include breakpoint(max-width $medium) {
+    flex-direction: column;
+    gap: 0.3em;
+  }
+}
+
+.cv-skill-cat {
+  flex: 0 0 10em;
+  font-weight: bold;
+}
+
+.cv-skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+
+.cv-chip {
+  padding: 0.15em 0.6em;
+  border-radius: 999px;
+  background-color: $lighter-gray;
+  font-size: 0.9em;
+  white-space: nowrap;
+}

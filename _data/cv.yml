@@ -1,0 +1,159 @@
+# Content for the CV page (/cv/). The downloadable PDF lives at files/Mason_Peterson_CV.pdf.
+
+pdf: "/files/Mason_Peterson_CV.pdf"
+
+summary: >
+  I am a final-year PhD student at MIT. I am passionate about multi-robot localization and
+  perception work that enables robots to accurately and efficiently understand their world,
+  particularly for enabling downstream decision-making. I believe that research should be rooted
+  in solving real problems, so my work focuses on developing scalable algorithms that show
+  improved performance on real robots.
+
+education:
+  - school: "Massachusetts Institute of Technology"
+    degree: "PhD, Aeronautical and Astronautical Engineering"
+    dates: "2024 – 2027 (expected)"
+    location: "Cambridge, MA"
+    details:
+      - "GPA: 5.00/5.00"
+      - "Coursework: Visual Navigation, Planning Under Uncertainty, Optimal Control, Feedback Control, Autonomy and Decision Making, Underactuated Robotics, Matrix Methods, Deep Learning"
+  - school: "Massachusetts Institute of Technology"
+    degree: "SM, Aeronautical and Astronautical Engineering"
+    dates: "2022 – 2024"
+    location: "Cambridge, MA"
+    details:
+      - "Thesis: “Relative Robot Localization and Frame Alignment for Multi-Robot Collaboration”"
+      - "GPA: 5.00/5.00"
+  - school: "Brigham Young University"
+    degree: "BS, Computer Engineering, Minor: Mathematics"
+    dates: "2018 – 2022"
+    location: "Provo, UT"
+    details:
+      - "GPA: 4.00/4.00 (Summa Cum Laude)"
+      - "Coursework: Aircraft Dynamics/Controls, Embedded Programming, Computer Systems"
+
+experience:
+  - org: "MIT, Aerospace Controls Lab (ACL)"
+    role: "Graduate Research Assistant, advised by Jonathan How"
+    dates: "Sep 2022 – Present"
+    location: "Cambridge, MA"
+    details:
+      - "Developed air-to-ground geo-localization algorithm resulting in a trajectory estimation error of 2.5 m over 20 km of driven data in both urban and unstructured environments"
+      - "Reduced multi-robot trajectory estimation error by 35% using object-based loop closures compared to visual-feature loop closures in real-world, campus-scale SLAM experiments"
+      - "Constructed methods for aligning robot coordinate frames online for collaborative multiple object tracking and trajectory planning"
+      - "Wrote research proposals resulting in $550,000 in lab funding for research in collaborative robotics"
+      - "Mentored 7 undergraduate researchers in developing perception algorithms for fleet of 12 robots"
+  - org: "Amazon Robotics, Innovation Lab"
+    role: "Applied Scientist II Intern"
+    dates: "Jun 2026 – Sep 2026"
+    location: "Westborough, MA"
+    details:
+      - "Architected a method for depth-free pose estimation of arbitrary objects using 3D vision foundation models, resulting in 100% success for estimating poses up to 10 m away with 0.5 m and 20 deg accuracy and 80% success for poses up to 5 m away with 5 cm and 5 deg accuracy"
+      - "Designed meta-learning method for predicting object motion onset from few observations in open-world scenarios resulting in zero-shot sim-to-real transfer and 17% error reduction compared to a VLM baseline"
+  - org: "Insitu"
+    role: "Guidance, Navigation, and Control Engineer Intern"
+    dates: "May 2022 – Aug 2022"
+    location: "Hood River, OR"
+    details:
+      - "Created winged VTOL (Vertical Take-Off and Landing) trim/linear model computing tool to better represent flight behavior in response to rotor downwash on rear rotors and tail"
+      - "Investigated aircraft responses in high winds resulting in changes to software parameters and wind limits to prevent potential safety hazards"
+  - org: "BYU, Multiple Agent Intelligent Coordination and Control (MAGICC) Lab"
+    role: "Undergraduate Research Assistant"
+    dates: "Apr 2021 – Apr 2022"
+    location: "Provo, UT"
+    details:
+      - "Implemented a flight controller to efficiently command a winged VTOL aircraft along a trajectory via ROS and PX4 Autopilot software to achieve stable, autonomous VTOL flight"
+      - "Designed and coded a nonlinear control allocation optimization algorithm that finds ideal winged VTOL actuator values to reduce tracking error by 90% in simulation"
+  - org: "BYU, Virtual Robot X Competition Team"
+    role: "Competition Team Member"
+    dates: "Aug 2021 – Apr 2022"
+    location: "Provo, UT"
+    details:
+      - "Led team through critical period of control architecture decisions to help team place 4th in worldwide competition"
+      - "Coded nested PID controller, trajectory generator, and LiDAR/camera object localization for simulated aquatic robot"
+
+awards:
+  - name: "Best Paper Award"
+    year: "2024"
+    venue: "RSS Workshop on Navigation & Mobile Manipulation in Challenging and Cluttered Natural Environments"
+  - name: "4th Place"
+    year: "2022"
+    venue: "Virtual Robot X Worldwide Competition"
+
+# "M. B. Peterson" is bolded automatically on the page.
+publications:
+  - heading: "Journal Papers"
+    papers:
+      - authors: "M. B. Peterson, Q. Li, Y. Jia, F. Cladera, C. Nieto-Granda, C. J. Taylor, and J. P. How"
+        title: "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments"
+        venue: "IEEE Robotics and Automation Letters (RA-L), 2026"
+      - authors: "A. Thomas, M. B. Peterson, and J. P. How"
+        title: "Gausslite: Online Task-Conditioned 3D Gaussian Splatting for Real-Time Robotic Mapping"
+        venue: "conditionally accepted to IEEE Robotics and Automation Letters (RA-L), 2026"
+  - heading: "Conference Papers"
+    papers:
+      - authors: "Y. Jia, M. B. Peterson, Q. Li, Y. Tian, and J. P. How"
+        title: "Distribution Estimation for Global Data Association Via Approximate Bayesian Inference"
+        venue: "IEEE International Conference on Robotics and Automation (ICRA), 2026"
+      - authors: "M. B. Peterson, Y. X. Jia, Y. Tian, A. Thomas, and J. P. How"
+        title: "ROMAN: Open-Set Object Map Alignment for Robust View-Invariant Global Localization"
+        venue: "Robotics: Science and Systems (RSS), 2025"
+      - authors: "M. B. Peterson, P. C. Lusk, A. Avila, and J. P. How"
+        title: "TCAFF: Temporal Consistency for Robot Frame Alignment"
+        venue: "IEEE International Conference on Robotics and Automation (ICRA), 2025"
+      - authors: "J. Strader, A. Ray, J. Arkin, M. B. Peterson, Y. Chang, N. Hughes, C. Bradley, Y. X. Jia, C. Nieto-Granda, R. Talak, C. Fan, L. Carlone, J. P. How, and N. Roy"
+        title: "Language-Grounded Hierarchical Planning and Execution with Multi-Robot 3D Scene Graphs"
+        venue: "International Symposium of Experimental Robotics (ISER), 2025"
+      - authors: "K. Kondo, C. T. Tewari, M. B. Peterson, A. Thomas, J. Kinnari, A. Tagliabue, and J. P. How"
+        title: "PUMA: Fully Decentralized Uncertainty-Aware Multiagent Trajectory Planner with Real-Time Image Segmentation-Based Frame Alignment"
+        venue: "IEEE International Conference on Robotics and Automation (ICRA), 2024"
+      - authors: "A. Tagliabue, K. Kondo, T. Zhao, M. B. Peterson, C. T. Tewari, and J. P. How"
+        title: "REAL: Resilience and Adaptation using Large Language Models on Autonomous Aerial Robots"
+        venue: "IEEE Conference on Decision and Control (CDC), 2024"
+      - authors: "M. B. Peterson, P. C. Lusk, and J. P. How"
+        title: "MOTLEE: Distributed Mobile Multi-Object Tracking with Localization Error Elimination"
+        venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023"
+      - authors: "M. B. Peterson, R. W. Beard, and J. B. Willis"
+        title: "Nonlinear, Low-Energy-Actuator-Prioritizing Control Allocation for Winged eVTOL UAVs"
+        venue: "Intermountain Engineering, Technology and Computing (IETC), 2022"
+  - heading: "Workshop Papers"
+    papers:
+      - authors: "M. B. Peterson, Y. X. Jia, Y. Tian, and J. P. How"
+        title: "Outdoor Global Localization via Robust Registration of 3D Open-Set Segments"
+        venue: "RSS 2024 Workshop on Navigation & Mobile Manipulation in Challenging and Cluttered Natural Environments, 2024"
+  - heading: "Preprints"
+    papers:
+      - authors: "M. B. Peterson, G. MacLin, C. Tabasso, J. P. How, J. Migdal, T. Brady, and T. Padir"
+        title: "Open-World Object Motion Anticipation via Meta-Learned Semantic Adaptation"
+        venue: "arXiv, 2026"
+      - authors: "G. MacLin, M. B. Peterson, C. Tabasso, V. Cichella, J. Migdal, T. Brady, and T. Padir"
+        title: "Continuous-Time Safe Planning and Control for Agile Quadrupeds"
+        venue: "arXiv, 2026"
+  - heading: "Theses"
+    papers:
+      - authors: "M. B. Peterson"
+        title: "Relative Robot Localization and Frame Alignment for Multi-Robot Collaboration"
+        venue: "S.M. thesis, Massachusetts Institute of Technology, 2024"
+
+skills:
+  - category: "Languages"
+    items: ["C/C++", "Python", "MATLAB", "Bash", "Java"]
+  - category: "Robotics Tools"
+    items: ["ROS1/2", "Open3D", "OpenCV", "Gazebo", "PyTorch", "PX4"]
+  - category: "Development Tools"
+    items: ["Git", "Linux", "Docker", "Vim", "VS Code"]
+  - category: "Perception"
+    items: ["Semantic mapping", "Pose-graph SLAM", "3D vision foundation models", "Multi-object tracking", "Place recognition", "Point cloud registration", "Graph neural networks", "Meta-learning"]
+  - category: "Planning & Control"
+    items: ["Model predictive control", "Control allocation", "Nonlinear optimization", "State-space/PID control"]
+  - category: "Sensors"
+    items: ["RealSense, ZED, Orbbec cameras", "Livox, Ouster, Velodyne, RoboSense LiDAR", "RPLIDAR", "Microstrain IMU"]
+  - category: "Robots"
+    items: ["Clearpath Husky & Jackal", "Agile-X Scout Mini & Ranger", "Pioneer AT", "Boston Dynamics Spot", "PX4 quadrotors"]
+
+service:
+  - "Reviewer for IROS: 2023–2026"
+  - "Reviewer for ICRA: 2024–2026"
+  - "Reviewer for RA-L: 2024–2026"
+  - "Reviewer for T-RO: 2026"
+  - "Reviewer for IJRR: 2026"

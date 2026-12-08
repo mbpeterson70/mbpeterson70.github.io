@@ -1,0 +1,109 @@
+---
+layout: archive
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+{% include base_path %}
+{% assign cv = site.data.cv %}
+
+<div class="cv">
+
+  <div class="cv-top">
+    <p class="cv-summary">{{ cv.summary }}</p>
+    <a class="cv-download" href="{{ base_path }}{{ cv.pdf }}" target="_blank" rel="noopener">
+      <i class="fa fa-file-pdf"></i> Download PDF
+    </a>
+  </div>
+
+  <h2 class="cv-heading">Education</h2>
+  <div class="cv-timeline">
+    {% for e in cv.education %}
+    <div class="cv-entry">
+      <div class="cv-entry-head">
+        <span class="cv-entry-title">{{ e.school }}</span>
+        <span class="cv-entry-date">{{ e.dates }}</span>
+      </div>
+      <div class="cv-entry-sub">
+        <span>{{ e.degree }}</span>
+        <span class="cv-entry-loc">{{ e.location }}</span>
+      </div>
+      {% if e.details %}
+      <ul>{% for d in e.details %}<li>{{ d }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <h2 class="cv-heading">Experience</h2>
+  <div class="cv-timeline">
+    {% for e in cv.experience %}
+    <div class="cv-entry">
+      <div class="cv-entry-head">
+        <span class="cv-entry-title">{{ e.org }}</span>
+        <span class="cv-entry-date">{{ e.dates }}</span>
+      </div>
+      <div class="cv-entry-sub">
+        <span>{{ e.role }}</span>
+        <span class="cv-entry-loc">{{ e.location }}</span>
+      </div>
+      {% if e.details %}
+      <ul>{% for d in e.details %}<li>{{ d }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <h2 class="cv-heading">Awards</h2>
+  <ul class="cv-plain">
+    {% for a in cv.awards %}
+    <li class="cv-award"><span><b>{{ a.name }}</b>, {{ a.venue }}</span> <span class="cv-entry-date">{{ a.year }}</span></li>
+    {% endfor %}
+  </ul>
+
+  <h2 class="cv-heading">Publications</h2>
+  {% for group in cv.publications %}
+  <h3 class="cv-subheading">{{ group.heading }}</h3>
+  <ol class="cv-pubs">
+    {% for p in group.papers %}
+    <li>
+      {{ p.authors | replace: "M. B. Peterson", "<b>M. B. Peterson</b>" }},
+      “{{ p.title }},” <i>{{ p.venue }}</i>.
+    </li>
+    {% endfor %}
+  </ol>
+  {% endfor %}
+
+  <h2 class="cv-heading">Software</h2>
+  <ul class="cv-plain">
+    {% for s in site.data.software %}
+    <li>
+      <a href="https://github.com/{{ s.github }}" target="_blank" rel="noopener"><b>{{ s.name }}</b></a>:
+      {{ s.description }}
+    </li>
+    {% endfor %}
+  </ul>
+
+  <h2 class="cv-heading">Technical Skills</h2>
+  <div class="cv-skills">
+    {% for group in cv.skills %}
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">{{ group.category }}</span>
+      <span class="cv-skill-items">
+        {% for item in group.items %}<span class="cv-chip">{{ item }}</span>{% endfor %}
+      </span>
+    </div>
+    {% endfor %}
+  </div>
+
+  <h2 class="cv-heading">Academic Service</h2>
+  <ul class="cv-plain">
+    {% for s in cv.service %}
+    <li>{{ s }}</li>
+    {% endfor %}
+  </ul>
+
+</div>
